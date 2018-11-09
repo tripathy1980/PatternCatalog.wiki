@@ -109,12 +109,16 @@ that a client can access its normal and advanced features.
 
 
 
+The Feature Table is Shown as follows.
 
+
+		Figure 1.3  Decorator features in 3 representations
 
 The classes mentioned in feature 4 are partially modeled by roles. Thereby,
 that the Decorator role  has an abstract character and the class GenericComponent
 is representative of abstract and concrete classes.There is no knowledge about the roles of a component needs to access. This has been documented in Feature 1.This is the extension of the functions of an object by accepting the additional roles at runtime is completely transparent.
 
+Feature 16 is represented by simply adding a new role to the concrete Decorators, which encapsulates the new function. There are no client roles. Their responsibilities are the methods of the Compartment Type as shown. There are methods of components those own only decorators. As per Riehle, The DecoratorClient has both methods callNewOperation and callOperation. But the ComponentClient role can only call the callOperation method only.  Both the clients are separated from each other by Riehle. The DecoratorClient has the capabilities of a ComponentClient and extends it even further.
 
+	All the 29 features found can be graphically displayed. Most of the features that can not be captured are available in the components applicability and implementation.
 
-Feature 16 is represented by simply adding a new role to the concrete Decorators, which encapsulates the new function. 

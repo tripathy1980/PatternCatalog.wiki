@@ -1,4 +1,6 @@
-1.1  Decorator Compartment
+# Decorator Pattern
+
+##  Decorator Compartment
 
 The decorator makes the object transparent at runtime which need to be extended. Clients don’t get the in about the feature enhancements.
 
@@ -7,7 +9,7 @@ The decorator makes the object transparent at runtime which need to be extended.
 
                              Figure 1.1 Composite Pattern Class Model
 
-Documentation
+## Documentation
 
 
 It contains DecoratorPattern as  CompartmentType and  GenType data types. The former allows the instantiation of the pattern and includes the role model methods. These allow clients access the roles of the component and the decorators can take over. The class implements own algorithms with the method operation. The clients use methods which
@@ -33,7 +35,10 @@ However, a class can only do the role once
 Decorator who owns an abstract character play. Therefore, at the relation as cardinal
 Condition on the side of Decorator roll 0 to 1 offered. From these multiplicities
 
-
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
 
 
 Evaluation

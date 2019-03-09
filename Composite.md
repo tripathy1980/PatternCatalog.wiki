@@ -2,7 +2,7 @@
 The Composite Pattern allows the objects in a tree or part-whole structure. Clients can differentiate between compositions of objects and individual objects . Therefore, the client can treat the node uniformly.
 
 
-# Figure 1 Composite Pattern Class Model
+## Figure 1 Composite Class Model
 
 ## Documentation
 The Figure 1 shows the class model of the composite pattern in the CROM representation. The Class GenericComponent is representative of classes that have a node in the tree represent. Thus, the classes Component, Composite and Leaf from the description of Gang of Four have summarized. Their different characteristics are in the presentation with the CROM through the roles that the GenericComponent class can play.  A class can play the role of root, parent and child nodes as explained by Gang of Four. A leaf class, can only play the child role. These roles shows how the node can fulfills.
@@ -10,7 +10,7 @@ The Figure 1 shows the class model of the composite pattern in the CROM represen
 Objects of class GenericClient can play the client roles as NodeClient and RootClient. So the one access the nodes and in the special case that can take over the second-named role, towards the root node. The Composite class enables the design pattern to instantiate and includes the role model described below.
 
 
-# Figure 2  RoleModel
+## Figure 2  Composite RoleModel
 
 In the Figure 2, The roles are primarily to those of Dirk Riehle classification. In the role model the methods and attributes are extended. The attributes are drawn over relations. The tree structure of the composite consists of 4 roles: Node, Parent, Child and Root. The Node represents as general role of nodes in the standard  tree implementation. The methods in child nodes has a reference to node methods.These child methods are the algorithm part
 of the design pattern. Methods to add and delete a child is counted as share. The parent role is played by a class that represents a grouping node. The Parent-Child relation has used in the role.
@@ -100,7 +100,7 @@ and RootClient. This feature is additionally rendered graphically.
 The Feature Table Explains all the properties as shown below.
 
 
-# Figure 3  Composite Pattern features in 3 representations
+## Figure 3  Composite Compartment features in 3 representations
 
 
 There is the class GenericComponent, which represents the classes Leaf and Composite in CROM. The function of the Component class inherits the role Node. By the role equivalence. The features 6th and 7th can not be represented by the CROM because there is no ability to specify the implementation of a method there. The feature 9 is described by the Parent-Child relation.

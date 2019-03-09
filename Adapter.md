@@ -10,13 +10,13 @@ Need to add pic1!!!!!!!
                                                 
 The Figure 1.1.1 describes the class model of the Object Adapter Pattern. It contains the class GenericComponent. The clients access methods of the Target class. The implementation of these functions is done by the adapter. The representation is the role. The adapter calls methods of the class GenericAdaptee.
 
-	The Adaptee class uses the algorithms from the existing classes.The algorithms are shown as the method specificOperation.GenericAdaptee is the subclasses of Adaptee. There are several Adaptee roles which are the instantiation of the pattern.The Adapter has different Adaptees and their subclasses can use it. The last type is the Compartment Type Object Adapter pattern. It contains methods by which the client uses the components.
+The Adaptee class uses the algorithms from the existing classes.The algorithms are shown as the method specificOperation.GenericAdaptee is the subclasses of Adaptee. There are several Adaptee roles which are the instantiation of the pattern.The Adapter has different Adaptees and their subclasses can use it. The last type is the Compartment Type Object Adapter pattern. It contains methods by which the client uses the components.
 
 
 Need to add pic2!!!!!!!  
 ## Figure 1.1.2 Adapter Pattern Role Model
 
-	There is a role Adapter.  The client can access it by the interface. This contains independent methods and function calls of the Adaptee classes. The method newOperation is the example of independent Adaptee method.The adaptee role is created by the useAdaptee relation.The Adaptee class plays for the eponymous role.
+There is a role Adapter.  The client can access it by the interface. This contains independent methods and function calls of the Adaptee classes. The method newOperation is the example of independent Adaptee method.The adaptee role is created by the useAdaptee relation.The Adaptee class plays for the eponymous role.
 
 The roles adapter and adaptee are instantiated atleast once. From this, the two occurrence constraints can be derived. The relation useAdaptee represents an adapter calling methods from its adaptee. Thus every adapter always has at least one adaptee. But it is also possible that an adapter can have several Adaptees.But, not every Adaptee has to be one at any one time can be used by  an Adapter.
 

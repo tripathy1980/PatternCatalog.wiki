@@ -94,7 +94,7 @@ b) The old state is not destroyed but only marked as inactive. The new condition
 
 |        |Features    |1|2|3|4|5|6|7|8|9|10|11|12|13a|13b|14a|14b|15|16|17|18|19|20a|20b|21|22a|22b|23|24|25|26|27|
 |--------|------------|-|-|-|-|-|-|-|-|-|--|--|--|---|---|---|---|--|--|--|--|--|---|---|--|---|---|--|--|--|--|--|
-|GoF     |Texual      |X|X||X|||X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|||||
+|GoF     |Texual      |X|X||X|||X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X||||
 |        |Code        ||||X|||X|X|X|X|||||X|X|||||||X||||||||
 |        |Graphically |||X|X|X|X|||||||||||||||||||||||||
 |Riehle  |Texual      |X|||||||||||||||||||||||||||X|X|X|X|

@@ -1,4 +1,4 @@
-# 1.1  Object Adapter Compartment
+# Object Adapter Compartment
 
 The adapter pattern can be adapted by an adapter object. Adapter works between the incompatible interfaces of the classes which work together.
 
@@ -6,15 +6,15 @@ The adapter pattern can be adapted by an adapter object. Adapter works between t
 
 Need to add pic1!!!!!!!   
 
-## Figure 1.1.1 Object Adapter Class Model
+ Figure 1 Object Adapter Class Model
                                                 
-The Figure 1.1.1 describes the class model of the Object Adapter Pattern. It contains the class GenericComponent. The clients access methods of the Target class. The implementation of these functions is done by the adapter. The representation is the role. The adapter calls methods of the class GenericAdaptee.
+The Figure 1 describes the class model of the Object Adapter Pattern. It contains the class GenericComponent. The clients access methods of the Target class. The implementation of these functions is done by the adapter. The representation is the role. The adapter calls methods of the class GenericAdaptee.
 
 The Adaptee class uses the algorithms from the existing classes.The algorithms are shown as the method specificOperation.GenericAdaptee is the subclasses of Adaptee. There are several Adaptee roles which are the instantiation of the pattern.The Adapter has different Adaptees and their subclasses can use it. The last type is the Compartment Type Object Adapter pattern. It contains methods by which the client uses the components.
 
 
 Need to add pic2!!!!!!!  
-## Figure 1.1.2 Adapter Pattern Role Model
+ Figure 2 Adapter Pattern Role Model
 
 There is a role Adapter.  The client can access it by the interface. This contains independent methods and function calls of the Adaptee classes. The method newOperation is the example of independent Adaptee method.The adaptee role is created by the useAdaptee relation.The Adaptee class plays for the eponymous role.
 
@@ -25,7 +25,6 @@ The roles adapter and adaptee are instantiated atleast once. From this, the two 
 1. The design pattern allows the transparent extension of the functions of an object at runtime. 
 
 2. The pattern should be for functions, such that every object of the class shoul not apply. 
-
 
 3. The pattern helps in static inheritance extension of a class, which is not practical.
 
@@ -69,9 +68,16 @@ b) The class into which the interface adaptation is to be installed delegates me
 
 The Feature Table Explains all the properties as shown below.
 
+|       |Features  |1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19|20|21|
+|-------|----------|-|-|-|-|-|-|-|-|-|--|--|--|--|--|--|--|--|--|--|--|--|
+|GoF    |Texual    |X|X|X|X|X| | | |X|X |X |X |X |X |X |X |X |X |X |  |  |
+|       |Code      | | | | | | | | | |  |  |  |  |  |  |  |  |  |  |  |  |
+|       |Graphical |X| | | | |X|X|X|X|X |  |  |  |  |  |  |  |  |  |  |  |
+|Riehle |Texual    |X||||||||X|X|||X||||||||
+|       |Graphical |||||||||X|X||||||||||X|X|
+|CROM   |Graphical |X||X||X|X|X|X|X|X|X|X|X|X||||||X|X|
 
-
-## Figure 1.1.3  Object Adapter features in 3 representations
+Figure 3  Object Adapter features in 3 representations
 
 
 Role adapters and GenericAdaptee classes explicitly indicate the characteristics 1,3, 12 and 13. Adaptee and its subclasses fulfill characteristics 5 and 14. The Adapter role plays the functionalities of class Target by GenericComponent.The inheritance leads to the same interfaces of the Target and Adapter classes.

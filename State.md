@@ -73,12 +73,12 @@ because state transitions can be controlled by the states.
 One is the same state-specific behavior and the other one is state can be different
 Classes which are public.
 
-_20. The state transfer depends on the stability of state model._
+**_20. The state transfer depends on the stability of state model._
 _a) The management of state transitions through the context is unexible and should only_
 _be used in an xed state model.???????????? Need to check_
 _b) The management of state transitions through the concrete states is exible. therefore_
 _The state model can be changed at any time without much effort. These_
-_Variant is documented in the component example code._
+_Variant is documented in the component example code._**
 
 21. The state transitions can be controlled by the concrete states, the context needs to provide a method for this..
 

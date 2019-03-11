@@ -100,6 +100,7 @@ and RootClient. This feature is additionally rendered graphically.
  
 The Feature Table Explains all the properties as shown below.
 |     |Features   |1|2|3|4|5|
+|-----|-----------|-|-|-|-|-|
 |Gof  |Textual    |X|X|X| |X|
 |     |Code       | | | | | |
 |     |Graphically|X| |X|X|X|

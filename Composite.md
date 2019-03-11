@@ -109,8 +109,6 @@ The Feature Table Explains all the properties as shown below.
 |      |Graphical |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |X |  |  |  |  |  |X |X |X |
 |CROM  |Graphical |X |X |X |X |X |  |  |X |X |X |X |X |X |X |X |X |X |  |  |  |  |  |  |  |  |  |X |  |X |X |X |X |X |X |  |
 
-
-![](https://github.com/tripathy1980/PatternCatalog/blob/master/Images/CompositeTable_1.png)
 Figure 3  Composite Compartment features in 3 representations
 
 

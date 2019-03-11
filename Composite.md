@@ -99,20 +99,15 @@ and RootClient. This feature is additionally rendered graphically.
 35. The composition constraints of the Role Relationship Matrix [Rie09, p. 36] apply.
  
 The Feature Table Explains all the properties as shown below.
-|     |Features   |1|2|3|4|5|
-|-----|-----------|-|-|-|-|-|
-|Gof  |Textual    |X|X|X| |X|
-|     |Code       | | | | | |
-|     |Graphically|X| |X|X|X|
 
-|     |Features  |1 |2 |3 |4 |5 |   |   |   |   |   |   |   |   |
-|-----|----------|--|--|--|--|--|---|---|---|---|---|---|---|---|
-|Gof  |Textual   |  |  |  |  |  |   |   |   |   |   |   |   |   |
-|     |Code      |  |  |  |  |  |   |   |   |   |   |   |   |   |
-|     |Graphical |  |  |  |  |  |   |   |   |   |   |   |   |   |
-|     |          |  |  |  |  |  |   |   |   |   |   |   |   |   |
-|     |          |  |  |  |  |  |   |   |   |   |   |   |   |   |
-|     |          |  |  |  |  |  |   |   |   |   |   |   |   |   |
+|      |Features  |1 |2 |3 |4 |5 |6 |7 |8 |9 |10|11|12|13|14|15|16|17|18|19|20|21|22|23|24|25|26|27|28|29|30|31|32|33|34|35|
+|------|----------|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|
+|Gof   |Textual   |X |X |X |  |X |X |  |  |  |X |X |X |X |X |X |X |X |X |X |X |X |X |X |X |X |X |  |  |  |  |  |  |  |  |  |  
+|      |Code      |  |  |  |  |  |  |X |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|      |Graphical |X |  |X |X |X |X |X |X |X |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|Riehle|Textual   |X |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |X |X |X |  |X |X |X |X |X |
+|      |Graphical |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |X |  |  |  |  |  |X |X |X |
+|CROM  |Graphical |X |X |X |X |X |  |  |X |X |X |X |X |X |X |X |X |X |  |  |  |  |  |  |  |  |  |X |  |X |X |X |X |X |X |  |
 
 
 ![](https://github.com/tripathy1980/PatternCatalog/blob/master/Images/CompositeTable_1.png)

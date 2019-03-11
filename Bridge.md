@@ -4,8 +4,8 @@ The bridge pattern allows separation of abstraction of a class from its implemen
 Therefore, the implementation can be changed at runtime. The design pattern also allows that the abstraction and implementation can vary and evolve independently.
 
 
-
-## Figure 1 Bridge Class Model
+![Figure 1: Bridge Class Model](https://github.com/tripathy1980/PatternCatalog/blob/master/Images/Bridge1.png)
+Figure 1: Bridge Class Model
 
 ## Documentation
                                                    
@@ -24,7 +24,8 @@ There are 2 role equivalencies in the model. The first expresses that a class pl
 
 
 
-## Figure 2 Bridge Pattern Role Model
+![Figure 2: Bridge Role Model](https://github.com/tripathy1980/PatternCatalog/blob/master/Images/Bridge2.png)
+Figure 2: Bridge Class Model
 
 ## Evaluation
 
@@ -87,9 +88,16 @@ The following features are to be found in the representation of Dirk Riehle desi
 25. The composition constraints from the Role Relationship Matrix [Rie09, p. 34] apply.
 
 The Feature Table is Shown as follows.
+|      |Features  |1 |2 |3 |4 |5 |6 |7 |8 |9 |10|11|12|13|14|15|16|17|18|19|20|21a|21b|21c|22|23|24|25|
+|------|----------|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|---|---|---|--|--|--|--|
+|Gof   |Textual   |X |X |X |X |X |X |X |X |X |X |X |X |X |X |  |X |X |X |X |X |   |   |   |  |  |  |  | 
+|      |Code      |  |  |  |  |x |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | X | X | X |  |  |  |  |  
+|      |Graphical |  |  |  |  |  |X |X |X |X |X |X |X |  |X |X |X |  |  |  |  |  |  |  |  |  |  |  |  |  
+|Riehle|Textual   |X |  |  |  |  |  |  |  |X |  |  |  |X |  |  |  |  |  |  |  | X | X | X |  |X |  |  | 
+|      |Graphical |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |X |X |X |X | 
+|CROM  |Graphical |X |X |X |X |X |X |X |X |X |X |X |X |X |X |X |  |  |  |  |  |X |X |X |X |X |X |X |  |
 
-
-## Figure 3  Bridge features in 3 representations
+Figure 3  Bridge features in 3 representations
 
 The Gang of Four relies mainly on one in their presentation of the design pattern
 textual description, some features in addition by graphical elements and example code

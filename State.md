@@ -92,6 +92,14 @@ b) The old state is not destroyed but only marked as inactive. The new condition
 27. There is a roll prohibition between the two roles of the design pattern.
 
 
+|        |Features    |1|2|3|4|5|6|7|8|9|10|11|12|13a|13b|14a|14b|15|16|17|18|19|20a|20b|21|22a|22b|23|24|25|26|27|
+|--------|------------|-|-|-|-|-|-|-|-|-|--|--|--|---|---|---|---|--|--|--|--|--|---|---|--|---|---|--|--|--|--|--|
+|GoF     |Texual      |X|X||X|||X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|||||
+|        |Code        ||||X|||X|X|X|X|||||X|X|||||||X||||||||
+|        |Graphically |||X|X|X|X|||||||||||||||||||||||||
+|Riehle  |Texual      |X|||||||||||||||||||||||||||X|X|X|X|
+|        |Graphically |||||||||||||||||||||||||||||||
+|CROM    |Graphically |X|X||||X|X|X|X|X|X|X|X|X|X|X|X||X|X|X|X|X||X|X|||||
 
 		Figure 3  State features in 3 representations
 
@@ -106,17 +114,8 @@ The  component in CROM representation assumes the corresponding state roles. Thi
 the two features specified by Riehle. The solution presented here uses the role-based
 But programming is stronger than Riehle's approach.
 
+
+
 **_?????????????? Last parahgraph. Which is represenyted in CROM??_**
-
-|        |Features    |1|2|3|4|5|6|7|8|9|10|11|12|13a|13b|14a|14b|15|16|17|18|19|20a|20b|21|22a|22b|23|24|25|26|27|
-|--------|------------|-|-|-|-|-|-|-|-|-|--|--|--|---|---|---|---|--|--|--|--|--|---|---|--|---|---|--|--|--|--|--|
-|GoF     |Texual      |X|X||X|||X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X||||||||
-|        |Code        ||||X|||X|X|X|X|||||X|X|||||||X||||||||
-|        |Graphically |||X|X|X|X|||||||||||||||||||||||||
-|Riehle  |Texual      |X|||||||||||||||||||||||||||X|X|X|X|
-|        |Graphically |||||||||||||||||||||||||||||||
-|CROM    |Graphically |X|X||||X|X|X|X|X|X|X|X|X|X|X|X||X|X|X|X|X||X|X|||||
-
-
 
 

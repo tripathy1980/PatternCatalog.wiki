@@ -92,10 +92,10 @@ The Feature Table is Shown as follows.
 |------|----------|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|---|---|---|--|--|--|--|
 |Gof   |Textual   |X |X |X |X |X |X |X |X |X |X |X |X |X |X |  |X |X |X |X |X |   |   |   |  |  |  |  | 
 |      |Code      |  |  |  |  |x |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | X | X | X |  |  |  |  |  
-|      |Graphical |  |  |  |  |  |X |X |X |X |X |X |X |  |X |X |X |  |  |  |  |  |  |  |  |  |  |  |  |  
+|      |Graphical |  |  |  |  |  |X |X |X |X |X |X |X |  |X |X |X |  |  |  |  |   |   |   |  |  |  |  |    
 |Riehle|Textual   |X |  |  |  |  |  |  |  |X |  |  |  |X |  |  |  |  |  |  |  | X | X | X |  |X |  |  | 
-|      |Graphical |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |X |X |X |X | 
-|CROM  |Graphical |X |X |X |X |X |X |X |X |X |X |X |X |X |X |X |  |  |  |  |  |X |X |X |X |X |X |X |  |
+|      |Graphical |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |   |   |   |X |X |X |X | 
+|CROM  |Graphical |X |X |X |X |X |X |X |X |X |X |X |X |X |X |X |  |  |  |  |  | X | X | X |X |X |X |  |  
 
 Figure 3  Bridge features in 3 representations
 

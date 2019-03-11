@@ -33,11 +33,6 @@ However, a class can only do the role once
 Decorator who owns an abstract character play. Therefore, at the relation as cardinal
 Condition on the side of Decorator roll 0 to 1 offered. From these multiplicities
 
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
-
 
 ##Evaluation
 
@@ -108,10 +103,19 @@ that a client can access its normal and advanced features.
 
 29. The composition constraints from the Role Relationship Matrix [Rie09, p. 29] apply.
 
+The Feature Table is Shown as follows.
+
+|      |Features  |1 |2 |3 |4 |5 |6 |7 |8 |9 |10|11|12|13|14|15|16|17|18|19|20|21|22|23|24|25|26|27|28|29|
+|------|----------|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|
+|Gof   |Textual   |X |X |X |  |  |X |X |  |  |  |X |  |X |X |X |X |  |  |  |  |  |  |  |  |  |  |  |  |  |  
+|      |Code      |  |  |  |  |  |X |X |X |X |X |X |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  
+|      |Graphical |X |  |  |X |X |X |  |X |X |  |X |X |X |X |  |X |  |  |  |  |  |X |X |X |X |X |X |X |X |
+|Riehle|Textual   |  |  |  |  |  |  |  |  |  |X |  |  |  |  |  |  |  |  |  |  |  |X |X |X |X |X |X |  |  |  
+|      |Graphical |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |X |  |X |  |  |  |  |  
+|CROM  |Graphical |X |X |X |X |X |X |X |X |X |X |X |X |X |X |X |X |X |X |X |X |X |X |X |X |X |X |X |X |X |
 
 
-
-		Figure 3  Decorator features in 3 representations
+Figure 3  Decorator features in 3 representations
 
 The classes mentioned in feature 4 are partially modeled by roles. Thereby,that the Decorator role  has an abstract character and the class GenericComponentis representative of abstract and concrete classes.There is no knowledge about the roles of a component needs to access. This has been documented in Feature 1.This is the extension of the functions of an object by accepting the additional roles at runtime is completely transparent.
 

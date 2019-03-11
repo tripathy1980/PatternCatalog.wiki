@@ -105,6 +105,15 @@ The Feature Table Explains all the properties as shown below.
 |     |Code       | | | | | |
 |     |Graphically|X| |X|X|X|
 
+|     |Features  |1 |2 |3 |4 |5 |   |   |   |   |   |   |   |   |
+|-----|----------|--|--|--|--|--|---|---|---|---|---|---|---|---|
+|Gof  |Textual   |  |  |  |  |  |   |   |   |   |   |   |   |   |
+|     |Code      |  |  |  |  |  |   |   |   |   |   |   |   |   |
+|     |Graphical |  |  |  |  |  |   |   |   |   |   |   |   |   |
+|     |          |  |  |  |  |  |   |   |   |   |   |   |   |   |
+|     |          |  |  |  |  |  |   |   |   |   |   |   |   |   |
+|     |          |  |  |  |  |  |   |   |   |   |   |   |   |   |
+
 
 ![](https://github.com/tripathy1980/PatternCatalog/blob/master/Images/CompositeTable_1.png)
 Figure 3  Composite Compartment features in 3 representations

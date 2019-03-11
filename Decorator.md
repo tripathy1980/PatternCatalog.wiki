@@ -25,16 +25,13 @@ Here the role model has an equivalence role. The docorator has an abstract chara
 
 There is a role relation useComponent  between Decorator and Component. This expresses the algorithms to be used by decorators. The Component and Decorators together represent the model. The Decorators having Component functions can only played by the class. This has been indicated as reflexive condition.
 
----------------------------
-An instance of Decorator is always uniquely assigned to a component. But the component can have infinite decorators. This is implemented by the roles of concrete decorators.
-The Generic Component can have a component with or without the decorator.
+
+An instance of Decorator is always uniquely assigned to a component. But the component can have infinite decorators. This is implemented by the roles of concrete decorators. The Generic Component can have a component with or without the decorator.
  
-However, a class can only do the role once
-Decorator who owns an abstract character play. Therefore, at the relation as cardinal
-Condition on the side of Decorator roll 0 to 1 offered. From these multiplicities
+However, a class can only do the role once the Decorator who owns an abstract character play. Therefore, at the relation as cardinal Condition on the side of Decorator roll 0 to 1 offered. From these multiplicities
 
 
-##Evaluation
+## Evaluation
 
 ???????????????????
 

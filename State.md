@@ -111,7 +111,7 @@ The  component in CROM representation assumes the corresponding state roles. Thi
 the two features specified by Riehle. The solution presented here uses the role-based
 But programming is stronger than Riehle's approach.
 
-_?????????????? Last parahgraph. Which is represenyted in CROM??_
+**_?????????????? Last parahgraph. Which is represenyted in CROM??_**
 
 
 

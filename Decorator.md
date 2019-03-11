@@ -1,6 +1,6 @@
 #  Decorator Compartment
 
-The decorator makes the object transparent at runtime which need to be extended. Clients don’t get the in about the feature enhancements.
+The decorator makes the object transparent at runtime which need to be extended. Clients don’t see this in the feature enhancements.
 
 ?????????????????
 

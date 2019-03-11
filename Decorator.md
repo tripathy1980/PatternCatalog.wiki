@@ -17,9 +17,7 @@ The roles in the diagram are Component and decorators. The role Component allows
 
 The Decorator role model has the interface as a component and specifies an interface for concrete decorators. These are the ConcreteDecorator role group. They represent the functions to which the componentcan be extended and implement the methods of the interfaces of Decorator and the Component. They use the implementation of the component class. The roles have their own methods and attributes which are represented by newOperation and newState.
 
-Always there is a class who plays the Component role. A component can participate in the design pattern even without a decorator
-if functions are to be added to the component at runtime. From this information
-you can derive the occurrence constraints.
+Always there is a class who plays the Component role. A component can participate in the design pattern even without a decorator if the functions are to be added to the component at runtime. From this information the constraints occurrence can be derived.
 
 Here the role model has an equivalence role. The docorator has an abstract character and has a role equivalence to role group ConcreteDecorator. By the Role Group Constraint of the role group must have classes that take the role of decorator and always plays at least one role of concrete decorators.
 
@@ -38,9 +36,7 @@ However, a class can only do the role once the Decorator who owns an abstract ch
 
 		Figure 2  Decorator role model
 
-1. The design pattern allows the transparent extension of the functions of a
-Object at runtime. The feature is also in the components intention, consequences
-and motivation documented by text.  
+1. The design pattern allows the transparent extension of the functions of a Object at runtime. 
 
 2. The pattern is used for the functions such that every object of a class don’t need to use.
 
@@ -73,8 +69,8 @@ Conditions.
 
 16. New features can be added in new decorators regardless of the component to be programmed. This increases the extensibility of the software.
 
-The following features are captured textually in the Implementation section.
 17. The distribution of functions generate many small similar objects at runtime.
+
 18. For a method call on the decorator, acts through delegation to the Component. However, the 2 objects are identified differently.
 
 19. With only one concrete decorator, the abstract decorator class is not necessary.
@@ -83,8 +79,7 @@ The following features are captured textually in the Implementation section.
 
 21. The desing pattern should be used for a complex component class. 
 
-22. The design pattern allows to extend the interface of a component so
-that a client can access its normal and advanced features.
+22. The design pattern allows to extend the interface of a component so that a client can access its normal and advanced features.
 
 23. The participants in the design pattern are ComponentClient, Component, Decorator client and decorator. 
 

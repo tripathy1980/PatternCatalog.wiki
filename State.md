@@ -1,32 +1,31 @@
-#State Compartment
+# State Compartment
 
 The state pattern is used to manage the state of objects. The tasks include are saving the current state and calculating the state transitions. The behavior of the objects depends on their own state. 
                              
 ## Documentation
+
+?????????
+Figure 1 State Class Model
+
 The classes are GenericComponent and StatePattern class. The GenericComponent class
 represents components to which states should be assigned. This can play all the roles. This is possible by playing the state roles over a role-based solution to get a state. So there is no aggregation between the Role Component and AbstractState to save his state. The role Component represents an element, which has a state and its behavior depends on this. It has methods for configuration by the initial assignment of a state. 
 
 In these algorithms, state transitions can be implemented. The role Component has an interface called Operation which represents the methods of algorithm. These are from client side. The changeState functions are for managing the state. The client is represented by role Client. It can configurate through her methods. The state roles can be divided into concrete roles and abstract state.  The  AbstractState has a function changeState that changes the state of the Component. It owns the methods of the algorithm part. The role Group ConcreteStates have these methods.  In abstracts state has the methods 
 
- In the role of the abstract
-State, these are specified as an interface with a standard implementation. In the
-concrete states, the methods of the algorithm portion are refined, in which the state spec
-? behave is implemented.
-In a meaningful instantiation of the design pattern, there is at least one component
-which exactly has an abstract state. That is why the role of abstract states
-played as often as the role Component. At the same time, it does not always have to be a client
-give. Even the roles of concrete states do not have to be at any time by a class
-to be played. From this information, the occurrence constraints can be derived.
+In the role of the abstract State, these are specified as an interface with a standard implementation. In the
+concrete states, the methods of the algorithm portion are refined, in which the state spec? behave is implemented.
+In a meaningful instantiation of the design pattern, there is at least one component which exactly has an abstract state. That is why the role of abstract states played as often as the role Component. At the same time, it does not always have to be a client give. Even the roles of concrete states do not have to be at any time by a class to be played. From this information, the occurrence constraints can be derived.
+
+?????????
+Figure 2 State Role Model
 
 
-Figure 1 State Class Model
-
-
-Evaluation
+## Evaluation
 
 The following characteristics are documented by the Gang of Four in the components applicability.
 
 1. The Compartment uses classes to represent elements of state spaces. The behavior of an object depends on its condition. 
+
 2. The design pattern separates the state-specific from the general behavior of a class.
 
 3. The participants are context, state and the concrete states. 
@@ -48,9 +47,8 @@ The following characteristics are documented by the Gang of Four in the componen
 11. The Context class can pass itself as parameter to methods of the states,
 so that it can be applied to the context.
 
-12. The clients do not call methods directly on the states, but only on
-the class context. This provides an interface for this and delegates the calls to the
-Conditions.
+12. The clients do not call methods directly on the states, but only on the class context. This provides an interface for this and delegates the calls to the Conditions.
+
 13. An object of the Context class must first be configured, in which you have a concrete one
 State is assigned.
 a) This can be done by the client.
@@ -66,12 +64,9 @@ b) concrete state classes.
 
 17. State transitions are accomplished by a type change of state.
 
-18. A context does not have to take care of the consistency of its condition,
-because state transitions can be controlled by the states.
+18. A context does not have to take care of the consistency of its condition, because state transitions can be controlled by the states.
 
-19. State objects can be shared without instance variables. Then have 2 context objects.
-One is the same state-specific behavior and the other one is state can be different
-Classes which are public.
+19. State objects can be shared without instance variables. Then have 2 context objects. One is the same state-specific behavior and the other one is state can be different Classes which are public.
 
 **_20. The state transfer depends on the stability of state model._
 _a) The management of state transitions through the context is unexible and should only_
@@ -113,6 +108,14 @@ But programming is stronger than Riehle's approach.
 
 **_?????????????? Last parahgraph. Which is represenyted in CROM??_**
 
+|        |Features    |1|2|3|4|5|6|7|8|9|10|11|12|13a|13b|14a|14b|15|16|17|18|19|20a|20b|21|22a|22b|23|24|25|26|27|
+|--------|------------|-|-|-|-|-|-|-|-|-|--|--|--|---|---|---|---|--|--|--|--|--|---|---|--|---|---|--|--|--|--|--|
+|GoF     |Texual      |X|X||X|||X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X||||||||
+|        |Code        ||||X|||X|X|X|X|||||X|X|||||||X||||||||
+|        |Graphically |||X|X|X|X|||||||||||||||||||||||||
+|Riehle  |Texual      |X|||||||||||||||||||||||||||X|X|X|X|
+|        |Graphically |||||||||||||||||||||||||||||||
+|CROM    |Graphically |X|X||||X|X|X|X|X|X|X|X|X|X|X|X||X|X|X|X|X||X|X|||||
 
 
 

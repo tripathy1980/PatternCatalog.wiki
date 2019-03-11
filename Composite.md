@@ -2,7 +2,8 @@
 The Composite Pattern allows the objects in a tree or part-whole structure. Clients can differentiate between compositions of objects and individual objects . Therefore, the client can treat the node uniformly.
 
 
-## Figure 1 Composite Class Model
+![Composite Class Model](https://github.com/tripathy1980/PatternCatalog/tree/master/Images/Composite1.png)
+ Figure 1 Composite Class Model
 
 ## Documentation
 The Figure 1 shows the class model of the composite pattern in the CROM representation. The Class GenericComponent is representative of classes that have a node in the tree represent. Thus, the classes Component, Composite and Leaf from the description of Gang of Four have summarized. Their different characteristics are in the presentation with the CROM through the roles that the GenericComponent class can play.  A class can play the role of root, parent and child nodes as explained by Gang of Four. A leaf class, can only play the child role. These roles shows how the node can fulfills.

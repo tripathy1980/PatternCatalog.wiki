@@ -99,6 +99,11 @@ and RootClient. This feature is additionally rendered graphically.
 35. The composition constraints of the Role Relationship Matrix [Rie09, p. 36] apply.
  
 The Feature Table Explains all the properties as shown below.
+|     |Features   |1|2|3|4|5|
+|Gof  |Textual    |X|X|X| |X|
+|     |Code       | | | | | |
+|     |Graphically|X| |X|X|X|
+
 
 ![](https://github.com/tripathy1980/PatternCatalog/blob/master/Images/CompositeTable_1.png)
 Figure 3  Composite Compartment features in 3 representations

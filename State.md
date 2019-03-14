@@ -35,7 +35,7 @@ The following characteristics are documented by the Gang of Four in the componen
 5. The class State is abstract. 
 
 6. The number of concrete states in the design pattern is not limited.
-
+7. Feature 7 is forgotten in the bachelor thesis
 7. The Context class decrypts the interface for methods and the client accesses these methods.
 .
 8. The Context class has an abstract state as an attribute, which is given by a concrete state Object.

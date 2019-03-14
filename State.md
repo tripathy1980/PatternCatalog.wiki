@@ -24,7 +24,7 @@ Figure 2 State Role Model
 
 The following characteristics are documented by the Gang of Four in the components applicability.
 
-1. The Compartment uses classes to represent elements of state spaces. The behavior of an object depends on its condition. 
+1. The design pattern uses classes to represent elements of state spaces. The behavior of an object depends on its condition. 
 
 2. The design pattern separates the state-specific from the general behavior of a class.
 
@@ -66,14 +66,11 @@ b) concrete state classes.
 
 18. A context does not have to take care of the consistency of its condition, because state transitions can be controlled by the states.
 
-19. State objects can be shared without instance variables. Then have 2 context objects. One is the same state-specific behavior and the other one is state can be different Classes which are public.
+19. State objects without instance variables can be shared. This means on the one hand that two context objects have the same state-specific behavior and on the other hand the state can be make know by different Classes.
 
-**_20. The state transfer depends on the stability of state model._
-_a) The management of state transitions through the context is unexible and should only_
-_be used in an xed state model.???????????? Need to check_
-_b) The management of state transitions through the concrete states is exible. therefore_
-_The state model can be changed at any time without much effort. These_
-_Variant is documented in the component example code._**
+20. The management of the state transfers depends on the stability of the state models.
+a) The context manages the state transfer. This is unflexible and should only be used with a fixed state machine.
+b) The states manages the state transfer on their own. This is flexible because the extension of the state machine can be done with only adding new states.
 
 21. The state transitions can be controlled by the concrete states, the context needs to provide a method for this..
 

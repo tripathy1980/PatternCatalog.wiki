@@ -99,12 +99,12 @@ The Feature Table is Shown as follows.
 
 |      |Features  |1 |2 |3 |4 |5 |6 |7 |8 |9 |10|11|12|13|14|15|16|17|18|19|20|21|22|23|24|25|26|27|28|29|
 |------|----------|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|
-|Gof   |Textual   |X |X |X |  |  |X |X |  |  |  |X |  |X |X |X |X |  |  |  |  |  |  |  |  |  |  |  |  |  |  
+|Gof   |Textual   |X |X |X |X |(X) |X |X |(X) |X |X |X |X |X |X |X |X |X |X |X |X |X |  |  |  |  |  |  |  |  |  
 |      |Code      |  |  |  |  |  |X |X |X |X |X |X |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  
-|      |Graphical |X |  |  |X |X |X |  |X |X |  |X |X |X |X |  |X |  |  |  |  |  |X |X |X |X |X |X |X |X |
-|Riehle|Textual   |  |  |  |  |  |  |  |  |  |X |  |  |  |  |  |  |  |  |  |  |  |X |X |X |X |X |X |  |  |  
-|      |Graphical |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |X |  |X |  |  |  |  |  
-|CROM  |Graphical |X |X |X |X |X |X |X |X |X |X |X |X |X |X |X |X |X |X |X |X |X |X |X |X |X |X |X |X |X |
+|      |Graphical |  |  |  |X |X |X |X |X |X |X |X |X |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|Riehle|Textual   |  |  |  |  |  |  |  |  |  |X |  |  |  |  |  |  |  |  |  |  |  |X |X |X |X |  |X |X |X |  
+|      |Graphical |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |X |X |X |X |  |  |  |  
+|CROM  |Graphical |X |  |  |X |X |X |  |X |X |  |X |X |X |X |  |X |  |  |  |  |  |X |X |X |X |X |X |X |X |
 
 
 Figure 3  Decorator features in 3 representations

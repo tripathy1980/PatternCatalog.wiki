@@ -37,7 +37,7 @@ The following characteristics are documented by the Gang of Four in the componen
 6. The number of concrete states in the design pattern is not limited.
 7. Feature 7 is forgotten in the bachelor thesis
 7. The Context class decrypts the interface for methods and the client accesses these methods.
-.
+
 8. The Context class has an abstract state as an attribute, which is given by a concrete state Object.
 
 9. The State class interface implements for the methods of concrete states.
@@ -51,12 +51,12 @@ so that it can be applied to the context.
 
 13. An object of the Context class must first be configured, in which you have a concrete one
 State is assigned.
-a) This can be done by the client.
-b) This can be done by the Context class in its constructor.
+   a) This can be done by the client.
+   b) This can be done by the Context class in its constructor.
 
 14. State transitions are the responsibility of the
-a) context class.
-b) concrete state classes.
+   a) context class.
+   b) concrete state classes.
 
 15. New states and state transitions have the encapsulation properties.
 
@@ -69,14 +69,14 @@ b) concrete state classes.
 19. State objects without instance variables can be shared. This means on the one hand that two context objects have the same state-specific behavior and on the other hand the state can be make know by different Classes.
 
 20. The management of the state transfers depends on the stability of the state models.
-a) The context manages the state transfer. This is unflexible and should only be used with a fixed state machine.
-b) The states manages the state transfer on their own. This is flexible because the extension of the state machine can be done with only adding new states.
+   a) The context manages the state transfer. This is unflexible and should only be used with a fixed state machine.
+   b) The states manages the state transfer on their own. This is flexible because the extension of the state machine can be done with only adding new states.
 
 21. The state transitions can be controlled by the concrete states, the context needs to provide a method for this..
 
 22. The following can happen with the state objects during the state change:
-a) The old state is destroyed while the new state is generated. This saves a context of the currently used states.
-b) The old state is not destroyed but only marked as inactive. The new condition which referenced in the context  is set as an active state. So a context must always store all states that it once possesses.
+   a) The old state is destroyed while the new state is generated. This saves a context of the currently used states.
+   b) The old state is not destroyed but only marked as inactive. The new condition which referenced in the context  is set as an active state. So a context must always store all states that it once possesses.
 
 23. In delegation-based programming languages, dynamic inheritance can be used to state.
 

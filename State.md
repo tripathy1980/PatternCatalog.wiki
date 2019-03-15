@@ -89,14 +89,14 @@ State is assigned.
 27. There is a roll prohibition between the two roles of the design pattern.
 
 
-|        |Features    |1|2|3|4|5|6|7 |8|9|10|11|12|13a|13b|14a|14b|15|16|17|18|19|20a|20b|21|22a|22b|23|24|25|26|27|
-|--------|------------|-|-|-|-|-|-|--|-|-|--|--|--|---|---|---|---|--|--|--|--|--|---|---|--|---|---|--|--|--|--|--|
-|GoF     |Texual      |X|X| |X| | |nA|X|X|X |X |X |X  |X  |X  |X  |X |X |X |X |X |X  |X  |X |X  |X  |X |  |  |  |  |
-|        |Code        | | | |X| | |nA|X|X|X |X |  |   |   |   |X  |X |  |  |  |  |   |   |X |   |   |  |  |  |  |  |
-|        |Graphically | | |X|X|X|X|nA| | |  |  |  |   |   |   |   |  |  |  |  |  |   |   |  |   |   |  |  |  |  |  |
-|Riehle  |Texual      |X| | | | | |nA| | |  |  |  |   |   |   |   |  |  |  |  |  |   |   |  |   |   |  |X |X |X |X |
-|        |Graphically | | | | | | |nA| | |  |  |  |   |   |   |   |  |  |  |  |  |   |   |  |   |   |  |  |  |  |  |
-|CROM    |Graphically |X|X| | | |X|nA|X|X|X |X |X |X  |X  |X  |X  |X |  |X |X |X |X  |X  |  |X  |X  |  |  |  |  |  |
+|        |Features    |1|2|3|4|5|6|8|9|10|11|12|13|14a|14b|15a|15b|16|17|18|19|20|21a|21b|22|23a|23b|24|25|26|27|28|
+|--------|------------|-|-|-|-|-|-|-|-|--|--|--|--|---|---|---|---|--|--|--|--|--|---|---|--|---|---|--|--|--|--|--|
+|GoF     |Texual      |X|X| |X| | |X|X|X |X |X |X |X  |X  |X  |X  |X |X |X |X |X |X  |X  |X |X  |X  |X |  |  |  |  |
+|        |Code        | | | |X| | |X|X|X |X |  |  |   |X  |   |   |  |  |  |  |  |   |X  |  |   |   |  |  |  |  |  |
+|        |Graphically | | |X|X|X|X| | |  |  |  |  |   |   |   |   |  |  |  |  |  |   |   |  |   |   |  |  |  |  |  |
+|Riehle  |Texual      |X| | | | | | | |  |  |  |  |   |   |   |   |  |  |  |  |  |   |   |  |   |   |  |X |X |X |X |
+|        |Graphically | | | | | | | | |  |  |  |  |   |   |   |   |  |  |  |  |  |   |   |  |   |   |  |  |X |X |X |
+|CROM    |Graphically |X|X|X| | |X|X|X|X |X |X |X |X  |X  |X  |X  |  |X |X |X |X |   |   |X |   |   |  |X |X |  |  |
 
 		Figure 3  State features in 3 representations
 

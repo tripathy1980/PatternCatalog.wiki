@@ -96,9 +96,14 @@ Features 7, 20 and 23 are also included in the presentation by the CROM. The fea
 
 **Of the features that only Riehle mentions, all can be graphically represented.**
 
-
-
-
+|       |Features    |1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19|20|21|22|23a|23b|24|25|26|27|
+|-------|------------|-|-|-|-|-|-|-|-|-|--|--|--|--|--|--|--|--|--|--|--|--|--|---|---|--|--|--|--|
+|GoF    |Texual      |X|X|X|X|X|X|X|X|||X||X||||X|X|X|X|X|X|X|X||||
+|       |Code|       ||||||||X|X|X|X|X|X|X||||||X||X|X||||
+|       |Graphically ||||||||X|X|X|X|X|X|X||||||||||||||
+|Riehle |Texual      |X|||||||||||||||||||||||||||
+|       |Graphically |X|X|X|X|||||||||||||||X||||||X|X|X|X
+|CROM   |Graphically |||||||X|X|X|X|X|X|X|X|X|X|X|X||X|||X|||||
 
 Figure 3  Mediator features in 3 representations
 

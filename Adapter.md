@@ -177,15 +177,16 @@ The Feature Table Explains all the properties as shown below.
 
 ## Figure 1.2.3  Class Adapter Pattern features in 3 representations
 
-Class Adapter|||||||||||||||||||||||||
+Class Adapter
+
 |        |Features    |1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19|20|21|
 |--------|------------|-|-|-|-|-|-|-|-|-|--|--|--|--|--|--|--|--|--|--|--|--|
-|GoF     |Texual      |X|X|X|X|X|||X|X|X|X|X|X|X|X|X|X|X|X|||||
-|        |Code        |X||X|||X||X||||||||X||||||||
-|        |Graphically |||X||X|X|X|X|X|||||||||||||||
-|Riehle  |Texual      |X|||||||X|X|||X||||||||||||
-|        |Graphically ||||||||X|X|||||||||||X|X|||
-|CROM    |Graphically |X||X||X|X|X|X|X|X|X|X|X|X|X|||||||||
+|GoF     |Texual      |X|X|X|X|X| | |X|X|X |X |X |X |X |X |X |X |X |X |  |  |
+|        |Code        |X| |X| | |X| |X| |  |  |  |  |  |  |X |  |  |  |  |  |
+|        |Graphically | | |X| |X|X|X|X|X|  |  |  |  |  |  |  |  |  |  |  |  |
+|Riehle  |Texual      |X| | | | | | |X|X|  |  |X |  |  |  |  |  |  |  |  |  |
+|        |Graphically | | | | | | | |X|X|  |  |  |  |  |  |  |  |  |  |X |X |
+|CROM    |Graphically |X| |X| |X|X|X|X|X|X |X |X |X |X |X |  |  |  |  |  |  |
 
 
 Features 1, 3, 11 and 12 can be represented by the CROM. This can be explained by adapters specifying by the role adapters and generic class adaptee. The characteristics 6th, 7th, 10th and 13th to 15th are defined by the adaptee-Class that can play the adapter role. The 8th characteristic is defined by the relation useAdaptee.

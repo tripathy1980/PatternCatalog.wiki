@@ -6,6 +6,9 @@ The iterator pattern allows access to a collection of objects without the need f
 
 The class diagram contains the data types GenType and Command. The data type GenType represents an unspecified Data types whose objects are to be stored in the collections of the design pattern. Command is needed to represent an internal iterator. This is done by a Clients called the for All method on the Compartment Type IteratorPattern. When input parameters include an object of type Command, then it saves in a string from a command. The iterator that calls this method uses the method parseText of the data type and thus determines which operation on all elements of a collection should be executed.
 
+![Figure 1: Composite Class Model](https://github.com/tripathy1980/PatternCatalog/blob/master/Images/IteratorClassDrg.png)
+Figure 1 Iterator Class Model
+
 The class IteratorPattern also allows clients to use external iterators and cursors. The methods that belong to these subsets of iterators are in the role diagram in Figure ????. Almost all methods use this class as input parameter, a pointer to an object of the class GenericIterator. This helps which iterator to work on in the design pattern.Thus, a collection can have several iterators, which have the same names. The method ColOperation is representative of the possibility that the client also directly call the methods of the collections and thus without detour over the iterator on the elements of the collection.
 
 The GenericIterator class can handle the iterator roles. In the class model, the GenericCollection class stores the objects of type GenType and makes accessible. This is done in the model by the items attribute and the method represented as colOperation. The class can play the role of Collection.
@@ -21,11 +24,8 @@ In the instantiation of the design pattern, there is at least one class which th
 Since the Iterator role should have an abstract character, so there should be no class, which plays only this role. There is a role equivalence between this and associated role group. This leads to a Role Group Constraints class that inherits the role of iterator just as exactly as a role from the role group which plays the ConcreteIterators.
 
 
-
-
-
-Figure 1 Iterator Class Model
-
+![Figure 1: Composite Class Model](https://github.com/tripathy1980/PatternCatalog/blob/master/Images/IteratorRoleDrg.png)
+Figure 1 Iterator Role Model
 
 ## Evaluation
 
@@ -87,6 +87,7 @@ b) An internal iterator automatically passes an operation passed to each element
 27. The client role interacts with all other roles.
 
 28. The role of iterator interacts with the roles aggregates and element.
+
 29. The role aggregates stores its elements.
 
 30. The composition constraints of the Role Relationship Matrix [Rie09, p. 38] apply.

@@ -2,9 +2,7 @@
 
 The decorator makes the object transparent at runtime which need to be extended. Clients don’t see this in the feature enhancements.
 
-?????????????????
-
-
+![Figure 1: Composite Class Model](https://github.com/tripathy1980/PatternCatalog/blob/master/Images/DecoratorClassDrg.png)
 Figure 1 Decorator Class Model
 
 ## Documentation
@@ -31,7 +29,7 @@ However, a class can only do the role once the Decorator who owns an abstract ch
 
 ## Evaluation
 
-???????????????????
+![Figure 1: Composite Class Model](https://github.com/tripathy1980/PatternCatalog/blob/master/Images/DecoratorRoleDrg.png)
 
 
 		Figure 2  Decorator role model

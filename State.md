@@ -4,8 +4,8 @@ The state pattern is used to manage the state of objects. The tasks include are 
                              
 ## Documentation
 
-?????????
-Figure 1 State Class Model
+![Figure 1: Composite Class Model](https://github.com/tripathy1980/PatternCatalog/blob/master/Images/StateClassDrg.png)
+Figure 1:  State Class Model
 
 The classes are GenericComponent and StatePattern class. The GenericComponent class
 represents components to which states should be assigned. This can play all the roles. This is possible by playing the state roles over a role-based solution to get a state. So there is no aggregation between the Role Component and AbstractState to save his state. The role Component represents an element, which has a state and its behavior depends on this. It has methods for configuration by the initial assignment of a state. 
@@ -16,8 +16,8 @@ In the role of the abstract State, these are specified as an interface with a st
 concrete states, the methods of the algorithm portion are refined, in which the state spec? behave is implemented.
 In a meaningful instantiation of the design pattern, there is at least one component which exactly has an abstract state. That is why the role of abstract states played as often as the role Component. At the same time, it does not always have to be a client give. Even the roles of concrete states do not have to be at any time by a class to be played. From this information, the occurrence constraints can be derived.
 
-?????????
-Figure 2 State Role Model
+![Figure 1: Composite Class Model](https://github.com/tripathy1980/PatternCatalog/blob/master/Images/StateRoleDrg.png)
+Figure 1:  State Role Model
 
 
 ## Evaluation
@@ -35,7 +35,9 @@ The following characteristics are documented by the Gang of Four in the componen
 5. The class State is abstract. 
 
 6. The number of concrete states in the design pattern is not limited.
+
 7. Feature 7 is forgotten in the bachelor thesis
+
 7. The Context class decrypts the interface for methods and the client accesses these methods.
 
 8. The Context class has an abstract state as an attribute, which is given by a concrete state Object.

@@ -1,7 +1,7 @@
 # Composite Compartment
 The Composite Pattern allows the objects in a tree or part-whole structure. Clients can differentiate between compositions of objects and individual objects . Therefore, the client can treat the node uniformly.
 
-![Figure 1: Composite Class Model](https://github.com/tripathy1980/PatternCatalog/blob/master/Images/Composite1.png)
+![Figure 1: Composite Class Model](https://github.com/tripathy1980/PatternCatalog/blob/master/Images/CompositeClassDrg.png)
 Figure 1: Composite Class Model
 
 ## Documentation
@@ -10,7 +10,7 @@ The Figure 1 shows the class model of the composite pattern in the CROM represen
 Objects of class GenericClient can play the client roles as NodeClient and RootClient. So the one access the nodes and in the special case that can take over the second-named role, towards the root node. The Composite class enables the design pattern to instantiate and includes the role model described below.
 
 
-![Figure 2: Composite Role Model](https://github.com/tripathy1980/PatternCatalog/blob/master/Images/Composite2.png)
+![Figure 1: Composite Class Model](https://github.com/tripathy1980/PatternCatalog/blob/master/Images/CompositeRoleDrg.png)
 Figure 2: Composite Role Model
 
 In the Figure 2, The roles are primarily to those of Dirk Riehle classification. In the role model the methods and attributes are extended. The attributes are drawn over relations. The tree structure of the composite consists of 4 roles: Node, Parent, Child and Root. The Node represents as general role of nodes in the standard  tree implementation. The methods in child nodes has a reference to node methods.These child methods are the algorithm part

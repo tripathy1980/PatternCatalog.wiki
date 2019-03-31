@@ -4,17 +4,16 @@ The adapter pattern can be adapted by an adapter object. Adapter works between t
 
 ## Documentation 
 
-Need to add pic1!!!!!!!   
-
- Figure 1 Object Adapter Class Model
+![Figure 1: Composite Class Model](https://github.com/tripathy1980/PatternCatalog/blob/master/Images/ObjectAdapterClassDrg.png)
+Figure 1 Object Adapter Class Model
                                                 
 The Figure 1 describes the class model of the Object Adapter Pattern. It contains the class GenericComponent. The clients access methods of the Target class. The implementation of these functions is done by the adapter. The representation is the role. The adapter calls methods of the class GenericAdaptee.
 
 The Adaptee class uses the algorithms from the existing classes.The algorithms are shown as the method specificOperation.GenericAdaptee is the subclasses of Adaptee. There are several Adaptee roles which are the instantiation of the pattern.The Adapter has different Adaptees and their subclasses can use it. The last type is the Compartment Type Object Adapter pattern. It contains methods by which the client uses the components.
 
 
-Need to add pic2!!!!!!!  
- Figure 2 Adapter Pattern Role Model
+![Figure 2: Composite Class Model](https://github.com/tripathy1980/PatternCatalog/blob/master/Images/ObjectAdapterRoleDrg.png)
+Figure 2  Object Adapter Pattern Role Model
 
 There is a role Adapter.  The client can access it by the interface. This contains independent methods and function calls of the Adaptee classes. The method newOperation is the example of independent Adaptee method.The adaptee role is created by the useAdaptee relation.The Adaptee class plays for the eponymous role.
 
@@ -109,18 +108,17 @@ The Class Adapter Pattern is similar to the Object Adapter pattern. In this vari
 
 Documentation
 
-Need to add pic1!!!!!!!   
-
-## Figure 1.2.1 Class Adapter Class Model
+ 
+![Figure 1: Composite Class Model](https://github.com/tripathy1980/PatternCatalog/blob/master/Images/ClassAdapterClassDrg.png)
+Figure 1 Class Adapter Class Model
 
 Figure 1.2.1 shows the class model of Class Adapter variant. It has the class GenericAdaptee as natural type. The ClassAdapterCompartment is a compartment which plays the roles of Adapter. Here there is no separate class GenericAdaptee as Natural type.
 Clients access the adaptee to use its algorithms. Parameters are also adapted by the methods of ClassAdapterCompartment. GenericAdaptee can indicate which adaptee should 
 be used.
 
 
-Need to add pic2!!!!!!! 					
-## Figure 1.2.2  Class Adapter Pattern Role Model
-
+![Figure 1: Composite Class Model](https://github.com/tripathy1980/PatternCatalog/blob/master/Images/ClassAdapterRoleDrg.png)
+Figure 2 Class Adapter Role Model
 
 Figure 1.2.2 shows the role diagram. It consists solely of the role adapter, which also has in this variant of the adapter pattern of the adapter and dependent independent methods. When an adaptee class fulfills this role, it inherits the interface of the role. This fulfills the same function as the inheritance of Adaptee's Class Adapters, which is described by the Gang of Four. This allows a client to access the GenericAdaptee class without knowing the interface of that class. Instead, the methods of role adapters are used. So the adaptation takes place
 

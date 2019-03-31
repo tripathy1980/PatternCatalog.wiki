@@ -3,7 +3,8 @@
 The mediator pattern encapsulates the cooperative behavior of multiple objects in the mediator. It is separated from the individual behavior and is not distributed to the objects. This pattern can avoid many-to-many interactions.
                            
 ## Documentation
-??????
+
+![Figure 1: Composite Class Model](https://github.com/tripathy1980/PatternCatalog/blob/master/Images/MediatorClassDrg.png)
 Figure 1:  Mediator Class Model
 
 Figure 1 shows the class diagram of the mediator compartment. It contains three classes, 
@@ -22,7 +23,7 @@ Atleast one class of the pattern plays the mediator role during instantiation. T
 
 There is a role equvalence between the role mediator and the role groups of concrete mediator roles. The mentioned role therefore has an abstract character. This means that a class can never play the role of Mediator alone, without a role from the role group ConcreteMediators. This is enforced by the Role Group Constraint in role group.
 
-??????
+![Figure 1: Composite Class Model](https://github.com/tripathy1980/PatternCatalog/blob/master/Images/MediatorRoleDrg.png)
 Figure 2:  Mediator Role Model
 
 There is a relation between the roles Mediator and Colleague. This expresses that

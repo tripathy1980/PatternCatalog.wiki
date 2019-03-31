@@ -4,7 +4,7 @@ The bridge pattern allows separation of abstraction of a class from its implemen
 Therefore, the implementation can be changed at runtime. The design pattern also allows that the abstraction and implementation can vary and evolve independently.
 
 
-![Figure 1: Bridge Class Model](https://github.com/tripathy1980/PatternCatalog/blob/master/Images/Bridge1.png)
+![Figure 1: Bridge Class Model](https://github.com/tripathy1980/PatternCatalog/blob/master/Images/BridgeClassDrg.png)
 Figure 1: Bridge Class Model
 
 ## Documentation
@@ -24,7 +24,8 @@ There are 2 role equivalencies in the model. The first expresses that a class pl
 
 
 
-![Figure 2: Bridge Role Model](https://github.com/tripathy1980/PatternCatalog/blob/master/Images/Bridge2.png)
+![Figure 1: Bridge Class Model](https://github.com/tripathy1980/PatternCatalog/blob/master/Images/BridgeRoleDrg.png)
+
 Figure 2: Bridge Role Model
 
 ## Evaluation

@@ -153,9 +153,6 @@ b) The class having the interface adaptation delegates method calls to correspon
 The Feature Table Explains all the properties as shown below.
 
 
-
-## Figure 1.2.3  Class Adapter Pattern features in 3 representations
-
 The Feature Table is Shown as follows.
 
 |        |Features    |1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19|20|21|

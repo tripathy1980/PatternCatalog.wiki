@@ -26,13 +26,10 @@ An instance of Decorator is always uniquely assigned to a component. But the com
  
 However, a class can only do the role once the Decorator who owns an abstract character play. Therefore, at the relation as cardinal Condition on the side of Decorator roll 0 to 1 offered. From these multiplicities
 
+![Figure 2: Decorator Role Model](https://github.com/tripathy1980/PatternCatalog/blob/master/Images/DecoratorRoleDrg.png)
+Figure 2  Decorator role model
 
 ## Evaluation
-
-![Figure 1: Composite Class Model](https://github.com/tripathy1980/PatternCatalog/blob/master/Images/DecoratorRoleDrg.png)
-
-
-		Figure 2  Decorator role model
 
 1. The design pattern allows the transparent extension of the functions of a Object at runtime. 
 

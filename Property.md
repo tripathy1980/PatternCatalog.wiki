@@ -13,10 +13,11 @@ The Compartment Type PropertyPattern allows  the instantiation of the Design pat
 
 The design pattern also contains the class GenericComponent. Objects of this class can play the roles of the role group Properties. Beyond this, all are the objects of assigned properties.
 
-The role model is shown in Figure ????????.  Here the properties of the roles can be found. There is an attribute in this model, which is the representative of the stored information of this property is available. It has a Role Group Constraint of 1 to infinity. This condition expresses that a component can have none, one or more properties.If a component does not have properties, then it does not play the role group.
+The role model is shown in Figure 2.  Here the properties of the roles can be found. There is an attribute in this model, which is the representative of the stored information of this property is available. It has a Role Group Constraint of 1 to infinity. This condition expresses that a component can have none, one or more properties.If a component does not have properties, then it does not play the role group.
 
-![Figure 1: Composite Class Model](https://github.com/tripathy1980/PatternCatalog/blob/master/Images/PropertyRoleDrg.png)
-Figure 1:  Property Role Model
+![Figure 2:  Property Role Model]
+(https://github.com/tripathy1980/PatternCatalog/blob/master/Images/PropertyRoleDrg.png)
+Figure 2:  Property Role Model
 
 
 ## Evaluation

@@ -173,6 +173,12 @@ Features 1, 3, 11 and 12 can be represented by the CROM. This can be explained b
 
 # 1.3  Object  & Class Adapter Pattern Comparision
 
-?????????????
+## Object Adapter 
+
+1- A single Adapter work with many Adaptee(the Adaptee and its hierarchy).
+
+## Class Adapter 
+
+1-A class Adapter adapts Adaptee to Target. This is by committing to a specific Adapter class will not work when we want to adapt a class and not to its subclasses.
 
 

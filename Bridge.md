@@ -19,12 +19,7 @@ In a meaningful instantiation of this pattern, there is at least one class that 
 
 There are 2 role equivalencies in the model. The first expresses that a class playing the Abstraction role must also play the role group RefinedAbstractions, and vice versa. Along with the Role Group Constraint of the role group, the equivalence implies that a component, in addition to the general abstraction role, also has to take on exactly one more refined abstraction role. The same thing happens between the role implementation and the concrete implementation roles. Here an object of class GenericImplementation plays the role of the general implementation and exactly one concrete implementation role. There are relations in the role model between client and abstraction as well as between the role and implementation. The useAbstraction relation describes how the client accesses the abstraction of a component. The second isImplementation relation is an aggregation and detects that the instances of the Abstraction role have exactly one instance of the abstract implementation role. It also describes that abstraction further delegates the client's method call from operation to the class playing the implementation role. It calls the method operationImp. This then executes this request on its concrete implementation role.
 
-
-			
-
-
-
-![Figure 1: Bridge Class Model](https://github.com/tripathy1980/PatternCatalog/blob/master/Images/BridgeRoleDrg.png)
+![Figure2 : Bridge Role Model](https://github.com/tripathy1980/PatternCatalog/blob/master/Images/BridgeRoleDrg.png)
 
 Figure 2: Bridge Role Model
 

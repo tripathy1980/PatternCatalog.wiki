@@ -65,7 +65,7 @@ b) The class into which the interface adaptation is to be installed delegates me
 
 21. The composition constraints from the Role Relationship Matrix [Rie09, p. 28] apply.
 
-The Feature Table Explains all the properties as shown below.
+The Feature Table is Shown as follows.
 
 |       |Features  |1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19|20|21|
 |-------|----------|-|-|-|-|-|-|-|-|-|--|--|--|--|--|--|--|--|--|--|--|--|
@@ -76,7 +76,7 @@ The Feature Table Explains all the properties as shown below.
 |       |Graphical |||||||||X|X||||||||||X|X|
 |CROM   |Graphical |X||X||X|X|X|X|X|X|X|X|X|X||||||X|X|
 
-Figure 3  Object Adapter features in 3 representations
+Figure 1.1.3:  Object Adapter features in 3 representations
 
 
 Role adapters and GenericAdaptee classes explicitly indicate the characteristics 1,3, 12 and 13. Adaptee and its subclasses fulfill characteristics 5 and 14. The Adapter role plays the functionalities of class Target by GenericComponent.The inheritance leads to the same interfaces of the Target and Adapter classes.
@@ -86,44 +86,25 @@ If an object of class GenericComponent plays the role Adapter, it takes over aut
 ???? 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 # 1.2  Class Adapter Compartment
 
 The Class Adapter Pattern is similar to the Object Adapter pattern. In this variant, only one class can be adapted by an adapter object,
 
 Documentation
 
- 
-![Figure 1: Composite Class Model](https://github.com/tripathy1980/PatternCatalog/blob/master/Images/ClassAdapterClassDrg.png)
-Figure 1 Class Adapter Class Model
+![](https://github.com/tripathy1980/PatternCatalog/blob/master/Images/ClassAdapterClassDrg.png)
+Figure 1.2.1: Class Adapter Class Model
 
 Figure 1.2.1 shows the class model of Class Adapter variant. It has the class GenericAdaptee as natural type. The ClassAdapterCompartment is a compartment which plays the roles of Adapter. Here there is no separate class GenericAdaptee as Natural type.
 Clients access the adaptee to use its algorithms. Parameters are also adapted by the methods of ClassAdapterCompartment. GenericAdaptee can indicate which adaptee should 
 be used.
 
-
-![Figure 1: Composite Class Model](https://github.com/tripathy1980/PatternCatalog/blob/master/Images/ClassAdapterRoleDrg.png)
-Figure 2 Class Adapter Role Model
+![](https://github.com/tripathy1980/PatternCatalog/blob/master/Images/ClassAdapterRoleDrg.png)
+Figure 1.2.2: Class Adapter Role Model
 
 Figure 1.2.2 shows the role diagram. It consists solely of the role adapter, which also has in this variant of the adapter pattern of the adapter and dependent independent methods. When an adaptee class fulfills this role, it inherits the interface of the role. This fulfills the same function as the inheritance of Adaptee's Class Adapters, which is described by the Gang of Four. This allows a client to access the GenericAdaptee class without knowing the interface of that class. Instead, the methods of role adapters are used. So the adaptation takes place
 
 ## Evaluation
-
 
 1. The design pattern converts one interface to another. This feature is documented in both intention and applicability.
 
@@ -175,7 +156,7 @@ The Feature Table Explains all the properties as shown below.
 
 ## Figure 1.2.3  Class Adapter Pattern features in 3 representations
 
-Class Adapter
+The Feature Table is Shown as follows.
 
 |        |Features    |1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19|20|21|
 |--------|------------|-|-|-|-|-|-|-|-|-|--|--|--|--|--|--|--|--|--|--|--|--|
@@ -186,6 +167,7 @@ Class Adapter
 |        |Graphically | | | | | | | |X|X|  |  |  |  |  |  |  |  |  |  |X |X |
 |CROM    |Graphically |X| |X| |X|X|X|X|X|X |X |X |X |X |X |  |  |  |  |  |  |
 
+Figure 1.2.3: Class Adapter features in 3 representations
 
 Features 1, 3, 11 and 12 can be represented by the CROM. This can be explained by adapters specifying by the role adapters and generic class adaptee. The characteristics 6th, 7th, 10th and 13th to 15th are defined by the adaptee-Class that can play the adapter role. The 8th characteristic is defined by the relation useAdaptee.
 

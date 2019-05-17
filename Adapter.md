@@ -5,7 +5,7 @@ The adapter pattern can be adapted by an adapter object. Adapter works between t
 ## Documentation 
 
 ![Figure 1: Composite Class Model](https://github.com/tripathy1980/PatternCatalog/blob/master/Images/ObjectAdapterClassDrg.png)
-Figure 1 Object Adapter Class Model
+Figure 1: Object Adapter Class Model
                                                 
 The Figure 1 describes the class model of the Object Adapter Pattern. It contains the class GenericComponent. The clients access methods of the Target class. The implementation of these functions is done by the adapter. The representation is the role. The adapter calls methods of the class GenericAdaptee.
 
@@ -13,7 +13,7 @@ The Adaptee class uses the algorithms from the existing classes.The algorithms a
 
 
 ![Figure 2: Composite Class Model](https://github.com/tripathy1980/PatternCatalog/blob/master/Images/ObjectAdapterRoleDrg.png)
-Figure 2  Object Adapter Pattern Role Model
+Figure 2: Object Adapter Pattern Role Model
 
 There is a role Adapter.  The client can access it by the interface. This contains independent methods and function calls of the Adaptee classes. The method newOperation is the example of independent Adaptee method.The adaptee role is created by the useAdaptee relation.The Adaptee class plays for the eponymous role.
 

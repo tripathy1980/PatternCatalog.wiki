@@ -114,7 +114,7 @@ Figure 3  Composite Compartment features in 3 representations
 
 There is the class GenericComponent, which represents the classes Leaf and Composite in CROM. The function of the Component class inherits the role Node. By the role equivalence. The features 6th and 7th can not be represented by the CROM because there is no ability to specify the implementation of a method there. The feature 9 is described by the Parent-Child relation.
 
-In the Figure 1.3, all the features have evaluated. A large part of the features  are described texually by Gang of Four. Riehle also used textual and graphical documentation. Among 35 features, 21 can be represented by CROM. 14 features captured, includes consequences and intention.
+In the Figure 3, all the features have evaluated. A large part of the features  are described texually by Gang of Four. Riehle also used textual and graphical documentation. Among 35 features, 21 can be represented by CROM. 14 features captured, includes consequences and intention.
 
 
 

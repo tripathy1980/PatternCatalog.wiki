@@ -16,8 +16,8 @@ In the role of the abstract State, these are specified as an interface with a st
 concrete states, the methods of the algorithm portion are refined, in which the state spec? behave is implemented.
 In a meaningful instantiation of the design pattern, there is at least one component which exactly has an abstract state. That is why the role of abstract states played as often as the role Component. At the same time, it does not always have to be a client give. Even the roles of concrete states do not have to be at any time by a class to be played. From this information, the occurrence constraints can be derived.
 
-![Figure 1: Composite Class Model](https://github.com/tripathy1980/PatternCatalog/blob/master/Images/StateRoleDrg.png)
-Figure 1:  State Role Model
+![Figure 2:  State Role Model](https://github.com/tripathy1980/PatternCatalog/blob/master/Images/StateRoleDrg.png)
+Figure 2:  State Role Model
 
 
 ## Evaluation

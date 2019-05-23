@@ -101,7 +101,7 @@ textual description, some features in addition by graphical elements and example
 be clarified. Riehle, on the other hand, uses text and graphics to the same extent.
 
 # Example
-The Bridge Example is implemented in scala. The following are the equivalence of the role diagram.
+The Bridge Example is implemented in scala. The following are the equivalence of the role model diagram.
 
 Vehicle -> Abstraction :: operation() ~ manufacture()
 
@@ -120,5 +120,6 @@ Produce -> ConcreteImplementation1 :: operationImp() ~ work()
 
 Assemble -> ConcreteImplementation2  :: operationImp() ~ work()
 
+Here Vehicle can play the role Car or Bike. The Workshop can play either Produce or Assemble role for any vehicle.
 
 

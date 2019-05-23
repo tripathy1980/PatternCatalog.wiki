@@ -104,21 +104,32 @@ be clarified. Riehle, on the other hand, uses text and graphics to the same exte
 The Bridge Example is implemented in scala. The following are the equivalence of the role diagram.
 
 Vehicle -> Abstraction
+
 operation() ~ manufacture()
+
 
 Car -> RefinedAbstraction1
+
 operation() ~ manufacture()
+
 
 Bike -> RefinedAbstraction2
+
 operation() ~ manufacture()
 
+
 Workshop -> Implementation
+
 operationImp() ~ work()
+
 
 Produce -> ConcreteImplementation1
+
 operationImp() ~ work()
 
+
 Assemble -> ConcreteImplementation2
+
 operationImp() ~ work()
 
 

@@ -121,6 +121,6 @@ ConcreteDecorator1 -> ConcreteDecorator1 :: operation() -> operation() :: The st
 
 ConcreteDecorator2 -> ConcreteDecorator2 :: operation() -> operation() :: The string text colour can be changed.
 
-
+The ConcreteDecorator1 & ConcreteDecorator2 can play the role of Decorator. The ComponentCore need to be decorated by the decorator.
 
 

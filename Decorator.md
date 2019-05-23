@@ -110,3 +110,17 @@ Feature 16 is represented by simply adding a new role to the concrete Decorators
 
 All the 29 features found can be graphically displayed. Most of the features that can not be captured are available in the components applicability and implementation.
 
+# Example
+The Decorator Example is implemented in scala. The following are the equivalence of the role model diagram.
+
+Component -> ComponentCore :: Created a string for decoration
+
+Decorator -> Decorator :: operation() -> operation() :: Here a string is passed to the Decorator
+
+ConcreteDecorator1 -> ConcreteDecorator1 :: operation() -> operation() :: The string border colour can be changed.
+
+ConcreteDecorator2 -> ConcreteDecorator2 :: operation() -> operation() :: The string text colour can be changed.
+
+
+
+

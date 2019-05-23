@@ -113,7 +113,10 @@ The Mediator Example is implemented in scala. The following are the equivalence 
 
 Mediator -> Mediator :: 
 
-ConcreteMediator1 -> AtcMediator :: 
+ConcreteMediator1 -> AtcMediator :: addColleague() -> registerFlight()
 
-Colleague -> Colleague ::
+Colleague -> Colleague :: 
+
+Flight & Runway play the role of Colleague. Then are communicated via the AtcMediator
+
 

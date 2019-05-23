@@ -176,11 +176,13 @@ Features 1, 3, 11 and 12 can be represented by the CROM. This can be explained b
 ## Object Adapter 
 
 1- A single Adapter work with many Adaptee(the Adaptee and its hierarchy).
+
 2- It uses composition and can wrap classes or interfaces, or both. It contains, as a private, encapsulated member, the class or interface object instance it wraps.
 
 ## Class Adapter 
 
 1-A class Adapter adapts Adaptee to Target. This is by committing to a specific Adapter class will not work when we want to adapt a class and not to its subclasses.
+
 2-This uses inheritance and can only wrap a class. 
 
 

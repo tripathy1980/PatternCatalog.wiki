@@ -23,7 +23,7 @@ The roles adapter and adaptee are instantiated atleast once. From this, the two 
 
 1. The design pattern allows the transparent extension of the functions of an object at runtime. 
 
-2. The pattern should be for functions, such that every object of the class shoul not apply. 
+2. The pattern should be for functions, such that every object of the class should not apply. 
 
 3. The pattern helps in static inheritance extension of a class, which is not practical.
 

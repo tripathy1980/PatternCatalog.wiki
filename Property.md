@@ -49,12 +49,12 @@ This design pattern is only discussed by Dirk Riehle.
 
 |        |Features    |1|2|3|4|5|6|7|8|9|10|11|12|
 |--------|------------|-|-|-|-|-|-|-|-|-|--|--|--|
-|GoF     |Texual      ||||||||||||
-|        |Code        ||||||||||||
-|        |Graphically ||||||||||||
-|Riehle  |Texual      |X|X|X|X|X|X|X|X|X|X|X|X|
-|        |Graphically ||||||X|X|||||
-|CROM    |Graphically |X|X|||X|X|X||X|X||X|
+|GoF     |Texual      | | | | | | | | | |  |  |  |
+|        |Code        | | | | | | | | | |  |  |  |
+|        |Graphically | | | | | | | | | |  |  |  |
+|Riehle  |Texual      |X|X|X|X|X|X|X|X|X|X |X |X |
+|        |Graphically | | | | | |X|X| | |  |  |  |
+|CROM    |Graphically |X|X| | |X|X|X| |X|X |  |  |
 
 Figure 3  Property features in 3 representations
 

@@ -9,7 +9,7 @@
 
 3: A Combined Formal Model for Relational Context-Dependent Roles - [a link][3]
 
-4: A Combined Formal Model for Relational Context-Dependent Roles - [a link][4]
+4: FRaMED: full-fledge role modeling editor (tool demo) - [a link][4]
 
 
 [1]: https://www.researchgate.net/publication/2505411_A_Role-Based_Design_Pattern_Catalog_of_Atomic_and_Composite_Patterns_Structured_by_Pattern_Purpose/ "A Role-BasedDesign Pattern Catalog of Atomic and Composite PatternsStructured by Pattern Purpose"

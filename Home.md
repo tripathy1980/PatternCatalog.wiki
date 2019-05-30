@@ -13,6 +13,8 @@
 
 5: Role Model Based Framework Design and Integration - [a link][5]
 
+6: SCROLL - SCala ROLes Language (A DSL based on Scala for role-based programming and dispatch) - [a link][6]
+
 
 [1]: https://www.researchgate.net/publication/2505411_A_Role-Based_Design_Pattern_Catalog_of_Atomic_and_Composite_Patterns_Structured_by_Pattern_Purpose/ "A Role-BasedDesign Pattern Catalog of Atomic and Composite PatternsStructured by Pattern Purpose"
 
@@ -24,6 +26,7 @@
 
 [5]: http://www.cs.cmu.edu/afs/cs/user/gyl/afslcc/OldFiles/trg/work/work/open/papers/98oopsla/paper.pdf/ "Role Model Based Framework Design and Integration)"
 
+[5]: https://github.com/max-leuthaeuser/SCROLL/ "SCROLL - SCala ROLes Language : A DSL based on Scala for role-based programming and dispatch)"
 
 
 

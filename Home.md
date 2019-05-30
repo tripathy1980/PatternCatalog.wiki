@@ -22,7 +22,7 @@
 
 [4]: https://dl.acm.org/citation.cfm?doid=2997364.2997371/ "FRaMED: full-fledge role modeling editor (tool demo)"
 
-[4]: http://www.cs.cmu.edu/afs/cs/user/gyl/afslcc/OldFiles/trg/work/work/open/papers/98oopsla/paper.pdf/ "Role Model Based Framework Design and Integration)"
+[5]: http://www.cs.cmu.edu/afs/cs/user/gyl/afslcc/OldFiles/trg/work/work/open/papers/98oopsla/paper.pdf/ "Role Model Based Framework Design and Integration)"
 
 
 

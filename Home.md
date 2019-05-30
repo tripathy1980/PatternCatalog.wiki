@@ -11,6 +11,8 @@
 
 4: FRaMED: full-fledge role modeling editor (tool demo) - [a link][4]
 
+5: Role Model Based Framework Design and Integration - [a link][5]
+
 
 [1]: https://www.researchgate.net/publication/2505411_A_Role-Based_Design_Pattern_Catalog_of_Atomic_and_Composite_Patterns_Structured_by_Pattern_Purpose/ "A Role-BasedDesign Pattern Catalog of Atomic and Composite PatternsStructured by Pattern Purpose"
 
@@ -19,6 +21,9 @@
 [3]: https://www.researchgate.net/publication/303522617_A_Combined_Formal_Model_for_Relational_Context-Dependent_Roles_Extended/ "A Combined Formal Model for Relational Context-Dependent Roles"
 
 [4]: https://dl.acm.org/citation.cfm?doid=2997364.2997371/ "FRaMED: full-fledge role modeling editor (tool demo)"
+
+[4]: http://www.cs.cmu.edu/afs/cs/user/gyl/afslcc/OldFiles/trg/work/work/open/papers/98oopsla/paper.pdf/ "Role Model Based Framework Design and Integration)"
+
 
 
 

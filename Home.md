@@ -5,6 +5,9 @@ Welcome to the PatternCatalog wiki!
 
 ## References
 
+1: A Role-BasedDesign Pattern Catalog of Atomic and Composite PatternsStructured by Pattern Purpose [a link 
+] [1]
+
 Some text with [a link][1] and
 another [link][2].
 

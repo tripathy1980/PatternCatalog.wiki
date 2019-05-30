@@ -3,11 +3,15 @@
 
 ## References
 
-1:  A Role-Based Design Pattern Catalog of Atomic and Composite Patterns Structured by Pattern Purpose - [a link][1]
+1: A Role-Based Design Pattern Catalog of Atomic and Composite Patterns Structured by Pattern Purpose - [a link][1]
 
-2:  A Metamodel Family for Role-Based Modeling and Programming Languages - [a link][2]
+2: A Metamodel Family for Role-Based Modeling and Programming Languages - [a link][2]
+
+3: A Combined Formal Model for Relational Context-Dependent Roles - [a link][3]
 
 [1]: https://www.researchgate.net/publication/2505411_A_Role-Based_Design_Pattern_Catalog_of_Atomic_and_Composite_Patterns_Structured_by_Pattern_Purpose/ "A Role-BasedDesign Pattern Catalog of Atomic and Composite PatternsStructured by Pattern Purpose"
 
 [2]: https://link.springer.com/content/pdf/10.1007/978-3-319-11245-9_8.pdf/ "A Metamodel Family for Role-Based Modeling and Programming Languages"
+
+[3]: https://www.researchgate.net/publication/303522617_A_Combined_Formal_Model_for_Relational_Context-Dependent_Roles_Extended/ "A Combined Formal Model for Relational Context-Dependent Roles"
 

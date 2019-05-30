@@ -83,9 +83,6 @@ Role adapters and GenericAdaptee classes explicitly indicate the characteristics
 
 If an object of class GenericComponent plays the role Adapter, it takes over automatically the interface of the played role. The client is not separated in this model. The features 8th and 9th are defined by the relation useAdaptee. The client role through the methods of Compartment Types are shown for feature 20.
 
-???? 
-
-
 # 1.2  Class Adapter Compartment
 
 The Class Adapter Pattern is similar to the Object Adapter pattern. In this variant, only one class can be adapted by an adapter object,

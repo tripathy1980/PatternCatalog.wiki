@@ -61,5 +61,6 @@ Figure 3  Property features in 3 representations
 
 The characteristic 7 represents in the CROM that the GenericComponent class plays the role of Properties of the role group. The role component functionalities is expressed by the GenericComponent class. The client captures the features 6th, 9th and 10th through the methods of the PropertyPattern class. The presentation by the CROM is violated by the composition determined by Riehle constraints. A Component is allowed to play the role of properties. 
 
-
+## Example
+![](https://github.com/tripathy1980/PatternCatalog/blob/master/Scala/Examples/ExampleImages/Property.png)
 

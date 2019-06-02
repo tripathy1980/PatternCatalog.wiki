@@ -108,15 +108,7 @@ Features 7, 20 and 23 are also included in the presentation by the CROM. The fea
 
 Figure 3  Mediator features in 3 representations
 
-# Example
-The Mediator Example is implemented in scala. The following are the equivalence of the role model diagram.
-
-Mediator -> Mediator :: 
-
-ConcreteMediator1 -> AtcMediator :: addColleague() -> registerFlight()
-
-Colleague -> Colleague :: 
-
-Flight & Runway play the role of Colleague. Then are communicated via the AtcMediator
+## Example
+![](https://github.com/tripathy1980/PatternCatalog/blob/master/Scala/Examples/ExampleImages/Mediator.png)
 
 

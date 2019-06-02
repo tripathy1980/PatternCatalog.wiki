@@ -113,6 +113,7 @@ The  component in CROM representation assumes the corresponding state roles. Thi
 the two features specified by Riehle. The solution presented here uses the role-based
 But programming is stronger than Riehle's approach.
 
-
+## Example
+![](https://github.com/tripathy1980/PatternCatalog/blob/master/Scala/Examples/ExampleImages/State.png)
 
 

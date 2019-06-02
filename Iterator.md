@@ -112,6 +112,7 @@ Almost all features not described are in the constituent implementation in the p
 
 Figure 3  Iterator features in 3 representations
 
-
+## Example
+![](https://github.com/tripathy1980/PatternCatalog/blob/master/Scala/Examples/ExampleImages/Iterator.png)
 
 

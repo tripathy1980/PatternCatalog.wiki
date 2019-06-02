@@ -168,7 +168,8 @@ Figure 1.2.3: Class Adapter features in 3 representations
 
 Features 1, 3, 11 and 12 can be represented by the CROM. This can be explained by adapters specifying by the role adapters and generic class adaptee. The characteristics 6th, 7th, 10th and 13th to 15th are defined by the adaptee-Class that can play the adapter role. The 8th characteristic is defined by the relation useAdaptee.
 
-
+## Example
+![](https://github.com/tripathy1980/PatternCatalog/blob/master/Scala/Examples/ExampleImages/ClassAdapter.png)
 
 
 # 1.3  Object  & Class Adapter Pattern Comparision

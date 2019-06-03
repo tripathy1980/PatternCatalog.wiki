@@ -116,7 +116,8 @@ There is the class GenericComponent, which represents the classes Leaf and Compo
 
 In the Figure 3, all the features have evaluated. A large part of the features  are described texually by Gang of Four. Riehle also used textual and graphical documentation. Among 35 features, 21 can be represented by CROM. 14 features captured, includes consequences and intention.
 
-
+## Example
+![](https://github.com/tripathy1980/PatternCatalog/blob/master/Scala/Examples/ExampleImages/Composite.png)
 
 
 

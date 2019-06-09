@@ -1,6 +1,16 @@
 ## Introduction
 
 ### GOF
+* Flexible,elegant, and ultimately reusable designs
+* Reduction in redesign
+* Greater reuse & flexibility
+* The four core features:
+* Pattern Name
+* * Problem
+* * Solution
+* * Consequenses
+* Lacks to model the systems behavior aspect
+
 Simple solutions by OO software design. 
 Represents structure, but not behavioral aspect.
 

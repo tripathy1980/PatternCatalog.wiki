@@ -1,6 +1,6 @@
 ## Introduction
 
-The Goal was on reusability of design patterns by explaining textual and graphical representation. CROM is the best to represent the patterns and should be further researched and investigated.CROM supports the error free implementation. But the composition of compartments in CROM need to be thoroughly investigated, researched and can be implemented.
+The Goal was on reusability of design patterns by explaining textual and graphical representation. CROM is the best to represent the patterns and should be further researched and investigated. CROM supports the error free implementation. But the composition of compartments in CROM need to be thoroughly investigated, researched and can be implemented.
 
 
 

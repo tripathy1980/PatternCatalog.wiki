@@ -1,27 +1,46 @@
 ## Introduction
 
+The Goal was on reusability of design patterns by explaining textual and graphical representation. CROM is the best to represent the patterns and should be further researched and investigated.CROM supports the error free implementation. But the composition of compartments in CROM need to be thoroughly investigated, researched and can be implemented.
+
+
+
 ### GOF
+
 * Flexible,elegant, and ultimately reusable designs
 * Reduction in redesign
 * Greater reuse & flexibility
 * The four core features:
-* Pattern Name
-* * Problem
-* * Solution
-* * Consequenses
+* Pattern Problem, Solution, Consequenses
 * Lacks to model the systems behavior aspect
 
-Simple solutions by OO software design. 
-Represents structure, but not behavioral aspect.
+Simple solutions by OO software design. Represents structure, but not behavioral aspect.
 
 ### Dirk Riehle approach
-Role-based modelling.
-Finer-grained than class based modelling.
+
+* A role defines the abstract state and behavior of an object
+* Objects play roles. A single object can play several roles, and several objects can play the same role.
+* The roles of objects play in a collaboration.
+* They are a natural concept capturing the behavior of participants in a collaboration.
+* Couldn’t able to support Context dependancy
+
 
 ### Compartment Role Object Model (CROM)
-Context Based Role Modeling
+
+* Context Dependant
+* Collaborative behaviour of the object
+* Coherent relational roles
+* Comprises intra-relationship constraints
+
 
 ### FRaMED: Full-Fledge Role Modeling Editor(Tool)
+
+FRaMED is built on the Eclipse platform and is available on GitHub.  It follows a model-driven approach and employs the Eclipse Modeling Framework (EMF).
+
+* Graphical role modeling editor for CROM
+* Supports all natures of roles and constraints
+* Used Scala Roles Language (SCROLL) 
+* Uses a custom Ecore metamodel for the graphical representation of CROM
+* Denotes Object Relation Model (ORM)
 
 
 ## References

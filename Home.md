@@ -1,5 +1,19 @@
 ## Introduction
 
+GOF
+
+Simple solutions by OO software design. 
+Represents structure, but not behavioral aspect.
+
+Dirk Riehle approach
+Role-based modelling.
+Finer-grained than class based modelling.
+
+Compartment Role Object Model (CROM)
+Context Based Role Modeling
+
+FRaMED: Full-Fledge Role Modeling Editor(Tool)
+
 
 ## References
 

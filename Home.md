@@ -59,6 +59,8 @@ FRaMED is built on the Eclipse platform and is available on GitHub.  It follows 
 
 7: FRaMED is the Full-fledged Role Modeling EDitor allowing the graphical specification of Role-based Software Systems by means of compartments (aka. contexts), objects, roles, and relationships - [a link][7]
 
+8: Kevin's Thesis - [a link][8]
+
 
 [1]: https://www.researchgate.net/publication/2505411_A_Role-Based_Design_Pattern_Catalog_of_Atomic_and_Composite_Patterns_Structured_by_Pattern_Purpose/ "A Role-BasedDesign Pattern Catalog of Atomic and Composite PatternsStructured by Pattern Purpose"
 
@@ -73,6 +75,8 @@ FRaMED is built on the Eclipse platform and is available on GitHub.  It follows 
 [6]: https://github.com/max-leuthaeuser/SCROLL/ "SCROLL - SCala ROLes Language : A DSL based on Scala for role-based programming and dispatch)"
 
 [7]: https://github.com/leondart/FRaMED/ "FRaMED is the Full-fledged Role Modeling EDitor allowing the graphical specification of Role-based Software Systems by means of compartments (aka. contexts), objects, roles, and relationships)"
+
+[8]: http://tud.qucosa.de/landing-page/?tx_dlf%5Bid%5D=http%3A%2F%2Ftud.qucosa.de%2Fapi%2Fqucosa%253A29811%2Fmets "Aktualisierung des Rollenbasierten Entwurfsmusterkatalogs"
 
 
 
